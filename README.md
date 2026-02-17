@@ -164,8 +164,12 @@ This project serves as a proof-of-concept for **"Post-Quantum OpenID Connect,"**
 
 ---
 
-### 👥 Team
+## 👥 Team
 
-* **[Trojan Valkyries]** - *Implementation & Design*
+**Trojan Valkyries** – Implementation & Design  
+
+- **Aishwarya Auti** – IIT2023095  
+- **Cherry Chhallani** – IIT2023063  
+- **Saniya Saini** – IIT2023052  
 
 ---
